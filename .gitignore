@@ -1,0 +1,18 @@
+# Local backup and archive files
+archive/
+*.bak
+*.tmp
+~$*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor and tooling files
+.vscode/
+.idea/
+
+# Exported or temporary review files
+outputs/
+previews/
+
